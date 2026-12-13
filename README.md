@@ -2,6 +2,8 @@
 
 SWE488 Software Implementation project.
 
+Live site: https://qileon.github.io/restaurant-allergen-checker/
+
 Team: Siraç Süzer, Işık Sarıdaş, Enes Mutlu
 
 A small web application that helps restaurant staff manage menu items, record
